@@ -55,7 +55,7 @@ const EventDetails: React.FC = () => {
              </div>
              <div className="flex items-center justify-center gap-2">
                 <Clock className="text-royal-blue" size={20} />
-                <span>08.00 - 14.00 WIB</span>
+                <span>09.00 - 14.00 WIB</span>
              </div>
              <div className="flex items-center justify-center gap-2 text-center">
                 <MapPin className="text-royal-blue flex-shrink-0" size={20} />
